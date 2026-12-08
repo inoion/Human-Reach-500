@@ -1,0 +1,52 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Database files and backups (contain the full research data)
+backups/
+*.dump
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.bundle
+
+# Crawl output: saved HTML, screenshots, request logs (private research archive)
+data/
+
+# Logs
+*.log
+logs/
+
+# Internal research documents (not published). The public dataset in docs/public/ is kept.
+docs/*.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

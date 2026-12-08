@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: humanreach-postgres
+    environment:
+      POSTGRES_USER: postgres
+      # Read from the project .env (git-ignored). Compose refuses to start if it is missing.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: humanreach
+    ports:
+      # Loopback only: the database is not reachable from other machines on the network.
+      - "127.0.0.1:${POSTGRES_HOST_PORT:-5433}:5432"
+    volumes:
+      - humanreach_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d humanreach"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  humanreach_pgdata:

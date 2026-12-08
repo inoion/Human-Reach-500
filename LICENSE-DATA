@@ -1,0 +1,29 @@
+HumanReach 500 dataset license
+==============================
+
+Scope: docs/public/humanreach500_public.csv (snapshot as of 8 December 2026).
+The source code in this repository is licensed separately under the MIT License (see LICENSE).
+
+The dataset is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the dataset for any purpose, including commercially,
+provided you give appropriate credit, link to the license and indicate whether
+changes were made. Suggested attribution:
+
+    HumanReach 500 (snapshot 8 December 2026), licensed under CC BY 4.0.
+
+Notes
+-----
+- The dataset records factual observations of publicly accessible websites at a
+  point in time. Websites may have changed since the snapshot.
+- Company names, brand names and trademarks belong to their respective owners.
+  They are used only to identify the websites observed and are not covered by
+  this license. The companies named did not participate in, review or endorse
+  this research.
+- Phone numbers and URLs are the companies' own published business contact
+  points. E-mail addresses are masked.
+- The HumanReach score is a research metric. It is not a legal or regulatory
+  compliance determination, a measure of customer-service quality, or a ranking.
+- The dataset is provided "as is", without warranty of any kind.
